@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/mini-social/static/css/main.06b76f48.css",
+    "main.js": "/mini-social/static/js/main.a397f441.js",
+    "index.html": "/mini-social/index.html",
+    "main.06b76f48.css.map": "/mini-social/static/css/main.06b76f48.css.map",
+    "main.a397f441.js.map": "/mini-social/static/js/main.a397f441.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.06b76f48.css",
+    "static/js/main.a397f441.js"
+  ]
+}
